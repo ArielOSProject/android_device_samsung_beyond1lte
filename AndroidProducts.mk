@@ -15,9 +15,13 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_beyond1lte.mk
+    $(LOCAL_DIR)/lineage_beyond1lte.mk \
+    $(LOCAL_DIR)/ariel_beyond1lte.mk \
 
 COMMON_LUNCH_CHOICES := \
     lineage_beyond1lte-eng \
     lineage_beyond1lte-user \
-    lineage_beyond1lte-userdebug
+    lineage_beyond1lte-userdebug \
+    ariel_beyond1lte-eng \
+    ariel_beyond1lte-user \
+    ariel_beyond1lte-userdebug \
