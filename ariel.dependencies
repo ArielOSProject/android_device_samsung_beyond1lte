@@ -8,5 +8,10 @@
         "arielos": true,
         "repository": "proprietary_vendor_samsung_exynos9820-common",
         "target_path": "vendor/samsung/exynos9820-common"
+    },
+    {
+        "arielos": true,
+        "repository": "android_device_samsung_exynos9820-common",
+        "target_path": "device/samsung/exynos9820-common"
     }
 ]
